@@ -145,12 +145,16 @@ section { padding: 70px 0; }
 #cat-joy:checked ~ .categorias label[for="cat-joy"],
 #cat-ctrl:checked ~ .categorias label[for="cat-ctrl"],
 #cat-fil:checked ~ .categorias label[for="cat-fil"],
+#cat-tierra:checked ~ .categorias label[for="cat-tierra"] {
+  background: var(--primario); border-color: var(--primario); color: var(--blanco);
+}
 #cat-f21:checked ~ .catalogo .producto:not(.f21),
 #cat-f24:checked ~ .catalogo .producto:not(.f24),
 #cat-ml:checked ~ .catalogo .producto:not(.ml),
 #cat-joy:checked ~ .catalogo .producto:not(.joy),
 #cat-ctrl:checked ~ .catalogo .producto:not(.ctrl),
 #cat-fil:checked ~ .catalogo .producto:not(.fil),
+#cat-tierra:checked ~ .catalogo .producto:not(.tierra) { display: none; }
 .producto .uso { color: var(--oscuro); font-size: .88rem; background: var(--claro); padding: 8px 10px; border-radius: 6px; }
 
 /* ===== Nosotros ===== */
