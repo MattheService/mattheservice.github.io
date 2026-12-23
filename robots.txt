@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mattheservice.github.io/sitemap.xml
+Sitemap: https://www.mattheservice.com.py/sitemap.xml
