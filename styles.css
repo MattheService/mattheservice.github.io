@@ -164,6 +164,11 @@ section { padding: 70px 0; }
 .ventaja .icono { font-size: 2.2rem; }
 .ventaja h3 { margin: 8px 0 4px; }
 .ventaja p { color: var(--gris); font-size: .93rem; }
+.mision-vision { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+.mv-card { background: var(--oscuro); color: var(--blanco); border-radius: var(--radio); border-top: 4px solid var(--primario); padding: 28px; }
+.mv-card h3 { color: var(--celeste); font-size: 1.3rem; margin-bottom: 8px; }
+.valores { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.titulo-interno { margin-top: 60px; }
 
 /* ===== Contacto ===== */
 .contacto { text-align: center; }
